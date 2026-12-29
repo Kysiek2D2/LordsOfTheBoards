@@ -1,0 +1,815 @@
+{
+  "tables": [
+    {
+      "id": "J7HqVYl6Tuo27sOvW_jdX",
+      "name": "notification",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "7oz8hA83IwCxIGxeIwX9p",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "JNz2eo42_MP1zlxrU0GmD",
+          "name": "user_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "3TqHLTHcqU0h9n551EHRE",
+          "name": "comment_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "isArray": false
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": -385.54296296539303,
+      "y": 740.5885002371585,
+      "hidden": false
+    },
+    {
+      "id": "M6b7yMNc68IMohgHIEXSo",
+      "name": "board_user_permission",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "IsQ5EQS7B_Fft_KvnxYDV",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "81aSLI2mS0lndRoCRvsF9",
+          "name": "board_user_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "T8dd30V5CgAwSmVlH8ks5",
+          "name": "board_permission_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": -1479.0894172314447,
+      "y": 413.1415253283436
+    },
+    {
+      "id": "0jsK8OTXL8ZM0_yFl3szh",
+      "name": "board_user",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "pUszHqsAyCQNLb22-iQOL",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "wqogYI_M1JNXMhzLRqXHS",
+          "name": "board_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "bFRXj_uOMO9zuEt6KPvrZ",
+          "name": "user_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": -1436.0125290594074,
+      "y": -197.87616745723096
+    },
+    {
+      "id": "_l0nZfP6KieR4g85JHkUa",
+      "name": "card_card_relation",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "jCnS9ZnZXxBR8e83Vtukt",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "Pd9PSlRuqUGpUrTFohjpE",
+          "name": "primary_card_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "JvCS32JE4lWUYC6D25G80",
+          "name": "related_card_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "RfCbXyl2xdcf0SoLKN5sv",
+          "name": "relation_type_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": 409.03362803910636,
+      "y": 93.09932119390561,
+      "width": 284
+    },
+    {
+      "id": "nh0uUQyTKaUY2Y5wMDqen",
+      "name": "card",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "ZPZZwMg1bxrM6lHg2BSMF",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "GZVuDZEjE5hSUqewPsWBC",
+          "name": "board_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "MHqLaLVc3FNw8hwxJP3c9",
+          "name": "card_status_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "LcUJpfgWRjlZpYTvZWpkv",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "255"
+        },
+        {
+          "id": "XoPapQPafuP1PBicLMFOT",
+          "name": "text",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": -119.35175849760901,
+      "y": 307.25070810733934
+    },
+    {
+      "id": "3Jg44dOQjOFSNO-vVgQpQ",
+      "name": "comment",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "gTns-EYWL-lnTIqSZwHx9",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "qQBGIBlCqk2KfxGszvCRW",
+          "name": "text",
+          "type": "TEXT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": 124.30611651957406,
+      "y": 816.698263676204
+    },
+    {
+      "id": "ATtOKNVGXjk6KFid3LSi5",
+      "name": "board_permission",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "uK1xqgKvIvexy_IQ6EMJx",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "45Wm3S1sXatgh9sXDu-zG",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "255"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": -867.3609058775714,
+      "y": 484.6207628634528
+    },
+    {
+      "id": "a4uipojxqr8CZrAvxGZYB",
+      "name": "card_status",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "4NVxaEm_6aMtgQS6LHLYt",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "TH6lvHeF-b8m-HQbQbBF1",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "255"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": 456.5096813134612,
+      "y": 499.1931992724212
+    },
+    {
+      "id": "40DfZWHiBuXr4u17mnvPr",
+      "name": "user",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "UCYN8d0NoMGt5fzE7Z58W",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "h27epuJzXX2XleFW7Cop3",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "255"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": -806.8772067024036,
+      "y": 14.237762899830685
+    },
+    {
+      "id": "UKB9fHeTlvQPCBhw6eD7M",
+      "name": "board",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "IjyXwiRy3aVrv4aWdCW6c",
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": ""
+        },
+        {
+          "id": "KASVBfymsWcrNKZ1AvBEH",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": true,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "255"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "locked": false,
+      "collapsed": false,
+      "x": -413.49890655061574,
+      "y": -313.4642548538314
+    },
+    {
+      "id": "AqC7f8XLR8nwTFNhfaCkT",
+      "name": "repository",
+      "x": -1574.2517006612059,
+      "y": -424.1422804575934,
+      "locked": false,
+      "fields": [
+        {
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "id": "YatMA-dGIAeoeuUMv2lv1",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "PgyxdNMQw9wy1SHh8wZke",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 255
+        },
+        {
+          "id": "cGfTLMHMZbILn5BWs2g5Z",
+          "name": "link",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": 255
+        },
+        {
+          "id": "bs6483nZ1jpAxhAN8EEXK",
+          "name": "board_id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 234
+    },
+    {
+      "id": "lGgzqyNI8Os7RARAaf06Z",
+      "name": "card_relation_type",
+      "x": 1070.7931232303683,
+      "y": 289.66238412474354,
+      "locked": false,
+      "fields": [
+        {
+          "name": "id",
+          "type": "UUID",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "id": "fiyC_eF2jl6aDHU6-pXC3",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "oS6MrvnD5aJRONVpoYWOI",
+          "name": "name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": 255
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false
+    }
+  ],
+  "relationships": [
+    {
+      "id": "oA1nG0NpLvwlZpmdxH9YR",
+      "name": "fk_card_board_id_board",
+      "startTableId": "nh0uUQyTKaUY2Y5wMDqen",
+      "endTableId": "UKB9fHeTlvQPCBhw6eD7M",
+      "fields": [
+        {
+          "startFieldId": "GZVuDZEjE5hSUqewPsWBC",
+          "endFieldId": "IjyXwiRy3aVrv4aWdCW6c"
+        }
+      ],
+      "startFieldId": "GZVuDZEjE5hSUqewPsWBC",
+      "endFieldId": "IjyXwiRy3aVrv4aWdCW6c",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "color": "#47a339"
+    },
+    {
+      "id": "fHbAgVZLU1t96A-SED8-h",
+      "name": "fk_card_card_status_id_card_status",
+      "startTableId": "nh0uUQyTKaUY2Y5wMDqen",
+      "endTableId": "a4uipojxqr8CZrAvxGZYB",
+      "fields": [
+        {
+          "startFieldId": "MHqLaLVc3FNw8hwxJP3c9",
+          "endFieldId": "4NVxaEm_6aMtgQS6LHLYt"
+        }
+      ],
+      "startFieldId": "MHqLaLVc3FNw8hwxJP3c9",
+      "endFieldId": "4NVxaEm_6aMtgQS6LHLYt",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "i2T560vp3pJAyqvL3RcV5",
+      "name": "fk_card_card_relation_primary_card_id_card",
+      "startTableId": "_l0nZfP6KieR4g85JHkUa",
+      "endTableId": "nh0uUQyTKaUY2Y5wMDqen",
+      "fields": [
+        {
+          "startFieldId": "Pd9PSlRuqUGpUrTFohjpE",
+          "endFieldId": "ZPZZwMg1bxrM6lHg2BSMF"
+        }
+      ],
+      "startFieldId": "Pd9PSlRuqUGpUrTFohjpE",
+      "endFieldId": "ZPZZwMg1bxrM6lHg2BSMF",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "Cn3kOy_S5t5YGhbYHRZci",
+      "name": "fk_card_card_relation_related_card_id_card",
+      "startTableId": "_l0nZfP6KieR4g85JHkUa",
+      "endTableId": "nh0uUQyTKaUY2Y5wMDqen",
+      "fields": [
+        {
+          "startFieldId": "JvCS32JE4lWUYC6D25G80",
+          "endFieldId": "ZPZZwMg1bxrM6lHg2BSMF"
+        }
+      ],
+      "startFieldId": "JvCS32JE4lWUYC6D25G80",
+      "endFieldId": "ZPZZwMg1bxrM6lHg2BSMF",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "_xZOKN-YP722lh-RV-3om",
+      "name": "fk_board_user_board_id_board",
+      "startTableId": "0jsK8OTXL8ZM0_yFl3szh",
+      "endTableId": "UKB9fHeTlvQPCBhw6eD7M",
+      "fields": [
+        {
+          "startFieldId": "wqogYI_M1JNXMhzLRqXHS",
+          "endFieldId": "IjyXwiRy3aVrv4aWdCW6c"
+        }
+      ],
+      "startFieldId": "wqogYI_M1JNXMhzLRqXHS",
+      "endFieldId": "IjyXwiRy3aVrv4aWdCW6c",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "19r7_EZ7bkjXppybqmA0s",
+      "name": "fk_board_user_user_id_app_user",
+      "startTableId": "0jsK8OTXL8ZM0_yFl3szh",
+      "endTableId": "40DfZWHiBuXr4u17mnvPr",
+      "fields": [
+        {
+          "startFieldId": "bFRXj_uOMO9zuEt6KPvrZ",
+          "endFieldId": "UCYN8d0NoMGt5fzE7Z58W"
+        }
+      ],
+      "startFieldId": "bFRXj_uOMO9zuEt6KPvrZ",
+      "endFieldId": "UCYN8d0NoMGt5fzE7Z58W",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "-8zW90wMHVlsjcaNd9X8e",
+      "name": "fk_board_user_permission_board_user_id_board_user",
+      "startTableId": "M6b7yMNc68IMohgHIEXSo",
+      "endTableId": "0jsK8OTXL8ZM0_yFl3szh",
+      "fields": [
+        {
+          "startFieldId": "81aSLI2mS0lndRoCRvsF9",
+          "endFieldId": "pUszHqsAyCQNLb22-iQOL"
+        }
+      ],
+      "startFieldId": "81aSLI2mS0lndRoCRvsF9",
+      "endFieldId": "pUszHqsAyCQNLb22-iQOL",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "HxX3BqyRgz0n9GSBlBXPT",
+      "name": "fk_board_user_permission_board_permission_id_board_permission",
+      "startTableId": "M6b7yMNc68IMohgHIEXSo",
+      "endTableId": "ATtOKNVGXjk6KFid3LSi5",
+      "fields": [
+        {
+          "startFieldId": "T8dd30V5CgAwSmVlH8ks5",
+          "endFieldId": "uK1xqgKvIvexy_IQ6EMJx"
+        }
+      ],
+      "startFieldId": "T8dd30V5CgAwSmVlH8ks5",
+      "endFieldId": "uK1xqgKvIvexy_IQ6EMJx",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "mC0_iVPniBAvgAZ9RErqn",
+      "name": "fk_notification_user_id_app_user",
+      "startTableId": "J7HqVYl6Tuo27sOvW_jdX",
+      "endTableId": "40DfZWHiBuXr4u17mnvPr",
+      "fields": [
+        {
+          "startFieldId": "JNz2eo42_MP1zlxrU0GmD",
+          "endFieldId": "UCYN8d0NoMGt5fzE7Z58W"
+        }
+      ],
+      "startFieldId": "JNz2eo42_MP1zlxrU0GmD",
+      "endFieldId": "UCYN8d0NoMGt5fzE7Z58W",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "fFCECb_eJTQjFb7VCQJSr",
+      "name": "fk_notification_comment_id_comment",
+      "startTableId": "J7HqVYl6Tuo27sOvW_jdX",
+      "endTableId": "3Jg44dOQjOFSNO-vVgQpQ",
+      "fields": [
+        {
+          "startFieldId": "3TqHLTHcqU0h9n551EHRE",
+          "endFieldId": "gTns-EYWL-lnTIqSZwHx9"
+        }
+      ],
+      "startFieldId": "3TqHLTHcqU0h9n551EHRE",
+      "endFieldId": "gTns-EYWL-lnTIqSZwHx9",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "wDN58IhB319d7Fle6s1N9",
+      "name": "fk_repository_board_id",
+      "startTableId": "AqC7f8XLR8nwTFNhfaCkT",
+      "endTableId": "UKB9fHeTlvQPCBhw6eD7M",
+      "fields": [
+        {
+          "startFieldId": "bs6483nZ1jpAxhAN8EEXK",
+          "endFieldId": "IjyXwiRy3aVrv4aWdCW6c"
+        }
+      ],
+      "startFieldId": "bs6483nZ1jpAxhAN8EEXK",
+      "endFieldId": "IjyXwiRy3aVrv4aWdCW6c",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action"
+    },
+    {
+      "id": "VVdWwT-mAVpGoM4btw7Dj",
+      "name": "fk_card_card_relation_relation_type_id",
+      "startTableId": "_l0nZfP6KieR4g85JHkUa",
+      "endTableId": "lGgzqyNI8Os7RARAaf06Z",
+      "fields": [
+        {
+          "startFieldId": "RfCbXyl2xdcf0SoLKN5sv",
+          "endFieldId": "fiyC_eF2jl6aDHU6-pXC3"
+        }
+      ],
+      "startFieldId": "RfCbXyl2xdcf0SoLKN5sv",
+      "endFieldId": "fiyC_eF2jl6aDHU6-pXC3",
+      "cardinality": "many_to_one",
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "color": "#47a339"
+    }
+  ],
+  "notes": [],
+  "subjectAreas": [],
+  "views": [],
+  "database": "postgresql",
+  "types": [],
+  "enums": [],
+  "title": "Lords of Boards ER diagram"
+}
