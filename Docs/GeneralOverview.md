@@ -1,9 +1,9 @@
-# 'LORDS OF BOARDS' APPLICATION GENERAL OVERVIEW
+# 'Lords of the Boards' APPLICATION GENERAL OVERVIEW
 
 ---
 Introduction
 ===
-'Lords of Boards' (LoB for short) is an application designed to plan, manage, 
+'Lords of the Boards' (LotB for short) is an application designed to plan, manage, 
 explore and learn new topics, skills, develop applications and in general used
 to plan and execute step by step plans.
 
@@ -33,9 +33,10 @@ create MR, merge to repo after the review.
 Non-functional features
 ===
 * ___user___ can log into application using username+password and see only boards related to him
+* Web application should be responsive, in other words, it should work well on mobile.
 
 ---
-Elements and phrases
+Domain model
 ===
 Application elements and key-words crucial to understand.
 ## Card
@@ -97,6 +98,11 @@ ___Board permissions___ can be:
 * edit elements
 * view only
 
+## Repository
+A ___repositories___ are related to a board.
+___User___ (or AI Agent) can know what is the set of repositories to commit to when
+working on a ___cards___ in a ___board___.
+
 ## User
 A single user that have access to different ___boards___.
 
@@ -132,4 +138,4 @@ Contains:
 
 Can be collapsed/extended with << or >> button.
 
-https://mermaid.ai/
+https://www.drawdb.app/editor/diagrams/796dc36f-eda1-4769-9d7c-7fe626f13cc9
